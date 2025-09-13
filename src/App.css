@@ -1,0 +1,61 @@
+.n8n-chat {
+    height: 100vh;
+}
+:root {
+    --chat--color-primary: #4a5e6d; /* Muted blue-grey for primary */
+    --chat--color-primary-shade-50: #435563;
+    --chat--color-primary-shade-100: #3c4c5a;
+    --chat--color-secondary: #5a6b7a; /* Subtle teal-grey for secondary */
+    --chat--color-secondary-shade-50: #50606e;
+    --chat--color-white: #e0e0e0; /* Off-white for better contrast */
+    --chat--color-light: #2e2e2e; /* Dark grey for light backgrounds */
+    --chat--color-light-shade-50: #373737;
+    --chat--color-light-shade-100: #4a4a4a;
+    --chat--color-medium: #6b6b6b; /* Mid-grey for balance */
+    --chat--color-dark: #1a1a1a; /* Deep grey for dark elements */
+    --chat--color-disabled: #5c5c5c; /* Muted grey for disabled states */
+    --chat--color-typing: #4f4f4f; /* Slightly lighter typing indicator */
+
+    --chat--spacing: 1rem;
+    --chat--border-radius: 0.25rem;
+    --chat--transition-duration: 0.15s;
+
+    --chat--window--width: 400px;
+    --chat--window--height: 600px;
+
+    --chat--input--text-color: var(--chat--color-white);
+    --chat--input--background: var(--chat--color-light-shade-100);
+
+    --chat--input--send--button--color: var(--chat--color-white);
+    --chat--input--send--button--background: var(--chat--color-light-shade-50);
+
+    --chat--header-height: auto;
+    --chat--header--padding: var(--chat--spacing);
+    --chat--header--background: var(--chat--color-dark);
+    --chat--header--color: var(--chat--color-white);
+    --chat--header--border-top: none;
+    --chat--header--border-bottom: none;
+    --chat--heading--font-size: 2em;
+    --chat--subtitle--font-size: inherit;
+    --chat--subtitle--line-height: 1.8;
+
+    --chat--textarea--height: 50px;
+
+    --chat--message--font-size: 1rem;
+    --chat--message--padding: var(--chat--spacing);
+    --chat--message--border-radius: var(--chat--border-radius);
+    --chat--message-line-height: 1.8;
+    --chat--message--bot--background: var(--chat--color-light);
+    --chat--message--bot--color: var(--chat--color-white);
+    --chat--message--bot--border: none;
+    --chat--message--user--background: var(--chat--color-secondary);
+    --chat--message--user--color: var(--chat--color-white);
+    --chat--message--user--border: none;
+    --chat--message--pre--background: rgba(255, 255, 255, 0.05); /* Light overlay for dark theme */
+
+    --chat--toggle--background: var(--chat--color-primary);
+    --chat--toggle--hover--background: var(--chat--color-primary-shade-50);
+    --chat--toggle--active--background: var(--chat--color-primary-shade-100);
+    --chat--toggle--color: var(--chat--color-white);
+    --chat--toggle--size: 64px;
+}
